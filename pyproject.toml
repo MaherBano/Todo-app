@@ -1,0 +1,24 @@
+[project]
+name = "todo-app"
+version = "0.1.0"
+description = "A simple Todo CLI application"
+requires-python = ">=3.13"
+dependencies = [
+    "uv",
+    "pytest", # Added for testing
+    "typer", # For CLI application
+    "rich", # For rich output in CLI
+]
+
+[project.scripts]
+todo = "todo_app.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "uv>=0.1.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv]
+
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
